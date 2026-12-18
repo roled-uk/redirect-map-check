@@ -1,0 +1,11 @@
+{
+  "name": "redirect-map-check",
+  "version": "1.0.0",
+  "description": "Dependency-free redirect map checks for site migrations.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "redirect-map-check": "bin/redirect-map-check.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin/", "src/", "examples/", "README.md", "LICENSE"]
+}

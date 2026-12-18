@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement to the redirect map checker.
+body:
+  - type: markdown
+    attributes:
+      value: Use example.com in examples and leave out credentials, personal data and private site details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What is difficult or missing in the current checks or CLI?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe the desired check result, option or output, with an example if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any existing options or workarounds you have tried.

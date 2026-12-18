@@ -1,0 +1,4 @@
+from,to,status
+https://www.example.com/old-page,https://www.example.com/new-page,301
+https://www.example.com/old-section,https://www.example.com/new-section,308
+https://www.example.com/old-search?q=example,https://www.example.com/search?q=example,
